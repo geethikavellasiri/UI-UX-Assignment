@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>About Us — My UI/UX Project</title>
+  <link rel="stylesheet" href="Style.css">
+</head>
+<body>
+
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="logo" href="index.html">MyStudio</a>
+
+    <nav class="main-nav">
+      <a class="nav-link" href="index.html">Home</a>
+      <a class="nav-link" href="about.html">About</a>
+      <a class="nav-link" href="contactus.html">Contact</a>
+    </nav>
+  </div>
+</header>
+
+<main class="container">
+
+  <section class="about">
+    <h1>Who We Are</h1>
+    <p>
+      We are a team focused on designing clean, user-centered experiences.  
+      Our goal is to build products that are simple, meaningful, and easy to use.
+    </p>
+
+    <h2>What We Do</h2>
+    <p>
+      We create web apps, mobile designs, dashboards, and UI systems that solve real problems.
+    </p>
+
+    <h2>Our Inspiration</h2>
+    <p><strong>Don Norman</strong> inspired us through human-centered design values.</p>
+
+    <div class="inspire-box">
+      <h3>How he inspired me</h3>
+
+      <p>• He taught me to focus on people first.</p>
+      <p>• He showed how small design choices reduce user mistakes.</p>
+      <p>• He taught me to test with real users, not assumptions.</p>
+      <p>• He taught me to value clear feedback and simple language.</p>
+    </div>
+
+    <h2>Our Values</h2>
+    <p>User-first thinking, Innovation, Simplicity, Quality, Consistency.</p>
+
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <p>&copy; <span id="year"></span> MyStudio</p>
+</footer>
+
+<script>
+  document.getElementById("year").textContent = new Date().getFullYear();
+</script>
+
+</body>
+</html>

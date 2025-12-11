@@ -1,0 +1,181 @@
+/* ---------- Basic Reset ---------- */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  background: #ffffff;
+  color: #222;
+  line-height: 1.5;
+}
+
+/* ---------- Container ---------- */
+.container {
+  width: 90%;
+  max-width: 1100px;
+  margin: auto;
+}
+
+/* ---------- Header & Nav ---------- */
+.site-header {
+  padding: 15px 0;
+  border-bottom: 1px solid #ddd;
+  margin-bottom: 20px;
+}
+
+.header-inner {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.logo {
+  font-weight: bold;
+  font-size: 18px;
+  text-decoration: none;
+  color: #222;
+}
+
+.main-nav a {
+  text-decoration: none;
+  color: #222;
+  margin-left: 15px;
+  padding: 6px 10px;
+  border-radius: 4px;
+}
+
+.main-nav a:hover {
+  background: #f1f1f1;
+}
+
+/* ---------- Hero ---------- */
+.hero {
+  margin: 30px 0;
+}
+
+.hero h1 {
+  font-size: 32px;
+  margin-bottom: 10px;
+}
+
+.hero .sub {
+  color: #555;
+  margin-bottom: 15px;
+}
+
+.email-form {
+  display: flex;
+  gap: 10px;
+  max-width: 400px;
+}
+
+.email-form input {
+  flex: 1;
+  padding: 10px;
+  border: 1px solid #ccc;
+}
+
+.btn {
+  padding: 10px 14px;
+  background: #0066cc;
+  color: #fff;
+  border: none;
+  cursor: pointer;
+}
+
+.btn:hover {
+  background: #005bb5;
+}
+
+/* ---------- Media Grid ---------- */
+.media-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 15px;
+  margin: 30px 0;
+}
+
+.media-grid img,
+.media-grid iframe {
+  width: 100%;
+  border-radius: 6px;
+}
+
+/* ---------- Forms ---------- */
+.contact-form,
+form {
+  display: grid;
+  gap: 15px;
+  max-width: 500px;
+}
+
+.form-row {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+
+input,
+select,
+textarea {
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+}
+
+textarea {
+  min-height: 100px;
+}
+
+/* ---------- About Page ---------- */
+.about h1,
+.about h2,
+.about h3 {
+  margin-bottom: 10px;
+}
+
+.about p,
+.inspire-box p {
+  margin-bottom: 8px;
+}
+
+.inspire-box {
+  border: 1px solid #ddd;
+  padding: 15px;
+  border-radius: 6px;
+  margin-top: 10px;
+}
+
+/* ---------- Contact Page ---------- */
+.social a {
+  margin-right: 10px;
+  text-decoration: none;
+  color: #0066cc;
+}
+
+/* ---------- Footer ---------- */
+.site-footer {
+  text-align: center;
+  padding: 15px 0;
+  margin-top: 30px;
+  border-top: 1px solid #ddd;
+  color: #555;
+}
+
+/* ---------- Responsive ---------- */
+@media (max-width: 768px) {
+  .media-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .main-nav {
+    display: none; /* You can add mobile nav later */
+  }
+
+  .email-form {
+    flex-direction: column;
+  }
+}
